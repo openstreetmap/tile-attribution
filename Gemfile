@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-gem 'git', '~> 6.0.0'
+gem 'git', '~> 6.1.0'
 gem 'json', '~> 3.3'
 gem 'octokit', '~> 10.0.0'
 
