@@ -10,4 +10,4 @@ gem 'rubocop', '~> 1.66', groups: 'development'
 
 gem "faraday-retry", "~> 2.4"
 
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
